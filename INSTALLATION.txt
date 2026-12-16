@@ -1,0 +1,7 @@
+1. Exporter les données V3.5.1 avant tout changement.
+2. Créer un projet Supabase. Dans SQL Editor exécuter schema.sql. Activer Auth email et confirmation email. Configurer Site URL avec l'adresse GitHub Pages.
+3. Dans config.js renseigner URL du projet et clé publishable (ou anon), jamais service_role ni secret.
+4. Créer un dépôt GitHub et déposer les fichiers web à la racine (index.html, config.js, cloud.js, sw.js, manifest.json, icônes). Activer Pages depuis Settings > Pages > Deploy from branch > main / root. Le code est public si dépôt public, pas les données Supabase. Ne jamais déposer les exports JSON personnels.
+5. Ouvrir le site HTTPS sur PC, importer la sauvegarde, créer le compte et confirmer email, puis se connecter et synchroniser. Sur iPhone ouvrir la même URL dans Safari, partager > Sur l'écran d'accueil. Se connecter au même compte et choisir la version cloud lors du premier conflit.
+6. Tester une modification sur PC, attendre 15 s, synchroniser sur iPhone, puis inversement. Tester hors ligne puis reconnexion. Ne pas modifier simultanément sur deux appareils : conflit de snapshots, pas de fusion automatique. En cas de conflit, Annuler préserve les données locales; exporter avant de choisir la version cloud.
+Limites : synchronisation seulement application ouverte, notifications non intégrées, aucun test serveur réel. Déconnexion conserve les données locales; ne pas utiliser sur appareil partagé. Données de santé : vérifier les conditions de confidentialité du service avant usage.
